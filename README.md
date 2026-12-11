@@ -1,7 +1,6 @@
 # Unified Cybersecurity Control Mapping Framework
 
-A practical security engineering and governance repository aligning **NIST CSF 2.0**, **ISO/IEC 27001:2022**, **NIST SP 800-53 Rev 5**, and **CIS Controls v8** across **GRC**, **IAM**, and **SOC** operations—complete with a hands-on consulting gap assessment lab.
-
+A practical security engineering and governance repository aligning **NIST CSF 2.0**, **ISO/IEC 27001:2022**, **NIST SP 800-53 Rev 5**, and **CIS Controls v8** across **GRC**, **IAM**, and **SOC** operations.
 ---
 
 ## 🎯 Project Overview
